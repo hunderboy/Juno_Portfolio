@@ -18,6 +18,11 @@ const groups: StackGroup[] = [
     summary: 'Android · Java · Kotlin · Flutter · Dart',
   },
   {
+    title: 'Flutter State Management',
+    chips: ['Riverpod', 'Getx', 'Bloc'],
+    summary: 'Riverpod · Getx · Cubit/BLoC',
+  },
+  {
     title: 'Infra',
     chips: ['firebase'],
     summary: 'Firebase · App Distiribution · Crashlytics',
