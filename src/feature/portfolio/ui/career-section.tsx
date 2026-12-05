@@ -35,8 +35,8 @@ export default function CareerSection() {
     {
       id: 'quick-archive',
       name: t('quick-archive.name'),
-      role: 'Lead Flutter Engineer & Co-founder',
-      period: '2025.01 - current',
+      role: 'Mobile Lead (창업팀)',
+      period: '2025.01 - 2026.12',
       description: t('quick-archive.description'),
       links: [{ title: 'Homepage', href: 'https://quickarchive.co.kr' }],
       thumbnail: '/images/company/quickarchive_logo.png',

@@ -25,7 +25,7 @@ const groups: StackGroup[] = [
   {
     title: 'Infra',
     chips: ['firebase'],
-    summary: 'Firebase · App Distiribution · Crashlytics',
+    summary: 'Firebase · App Distribution · Crashlytics',
   },
   {
     title: 'Tooling & CI/CD',

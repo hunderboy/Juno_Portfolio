@@ -16,9 +16,9 @@ export default function WorkingDayCard() {
           {t('experience.title', { years: N년차 })}
         </p>
         <div className="m-0 mt-1 text-sm text-muted-foreground">
-          <TextAnimate animation="slideUp" by="word" repeat duration={3}>
+          {/* <TextAnimate animation="slideUp" by="word" repeat duration={3}>
             {t('experience.workdays', { days: lastCompanyPlayDays })}
-          </TextAnimate>
+          </TextAnimate> */}
         </div>
       </div>
     </LabeledSection>
